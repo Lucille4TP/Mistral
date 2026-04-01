@@ -1,0 +1,16 @@
+Mods: {
+	Mistral: {
+		ItemName.MistralBlade: Mistral Sword
+		ItemToolTip.MistralBlade: A Mistral Sword.
+
+		MapObject: {
+		}
+	}
+}
+
+Items: {
+	MistralBlade: {
+		DisplayName: Mistral Blade
+		Tooltip: ""
+	}
+}

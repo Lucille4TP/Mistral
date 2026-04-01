@@ -1,0 +1,3 @@
+displayName = Mistral
+author = Lucille
+version = 0.1
